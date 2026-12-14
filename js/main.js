@@ -118,8 +118,137 @@
     });
   }
 
+  /* ---------- 6. 상품 주문창 (갤러리 · 옵션 · 수량 · 장바구니 · 구매) ---------- */
+  var won = function (n) { return n.toLocaleString("ko-KR"); };
+
+  function initGallery() {
+    var main = document.getElementById("productMainImg");
+    var thumbs = document.querySelectorAll(".product__thumb");
+    if (!main) return;
+    Array.prototype.forEach.call(thumbs, function (t) {
+      t.addEventListener("click", function () {
+        setMainImage(t.getAttribute("data-src"));
+      });
+    });
+  }
+  function setMainImage(src) {
+    var main = document.getElementById("productMainImg");
+    if (!main || !src) return;
+    main.closest(".ph").classList.remove("is-missing");
+    main.src = src;
+    Array.prototype.forEach.call(document.querySelectorAll(".product__thumb"), function (t) {
+      t.classList.toggle("is-active", t.getAttribute("data-src") === src);
+    });
+  }
+
+  function initOrder() {
+    var select = document.getElementById("optSelect");
+    var qtyInput = document.getElementById("qtyInput");
+    if (!select || !qtyInput) return;
+    var priceEl = document.querySelector("[data-price]");
+    var originEl = document.querySelector("[data-origin]");
+    var rateEl = document.querySelector("[data-rate]");
+    var totalEl = document.querySelector("[data-total]");
+    var cartCount = document.querySelector(".site-cart__count");
+    var CART_KEY = "goguma_cart";
+
+    function current() { return select.options[select.selectedIndex]; }
+    function qty() {
+      var n = parseInt(qtyInput.value, 10);
+      if (isNaN(n) || n < 1) n = 1;
+      if (n > 20) n = 20;
+      return n;
+    }
+    function render() {
+      qtyInput.value = qty();
+      var opt = current();
+      if (!opt.value) { totalEl.textContent = "0"; return; }
+      var price = Number(opt.getAttribute("data-price"));
+      var origin = Number(opt.getAttribute("data-origin"));
+      priceEl.textContent = won(price) + "원";
+      originEl.textContent = won(origin) + "원";
+      rateEl.textContent = Math.round((1 - price / origin) * 100) + "%";
+      totalEl.textContent = won(price * qty());
+    }
+    function renderCart() {
+      var cart = store.get(CART_KEY) || {};
+      var count = 0;
+      for (var k in cart) if (cart.hasOwnProperty(k)) count += cart[k];
+      cartCount.textContent = String(count);
+      cartCount.hidden = count === 0;
+    }
+
+    select.addEventListener("change", function () {
+      render();
+      setMainImage(current().getAttribute("data-img"));
+    });
+    qtyInput.addEventListener("change", render);
+    Array.prototype.forEach.call(document.querySelectorAll(".qty__btn"), function (b) {
+      b.addEventListener("click", function () {
+        qtyInput.value = qty() + Number(b.getAttribute("data-qty"));
+        render();
+      });
+    });
+
+    Array.prototype.forEach.call(document.querySelectorAll(".order__btn"), function (b) {
+      b.addEventListener("click", function () {
+        var opt = current();
+        if (!opt.value) {
+          toast("옵션을 선택해 주세요.");
+          select.focus();
+          return;
+        }
+        if (b.getAttribute("data-action") === "cart") {
+          var cart = store.get(CART_KEY) || {};
+          cart[opt.value] = (cart[opt.value] || 0) + qty();
+          store.set(CART_KEY, cart);
+          renderCart();
+          toast(opt.value + " " + qty() + "개를 장바구니에 담았어요.");
+        } else {
+          // 실제 결제 페이지 주소를 연결하세요. 예) location.href = "https://.../order?opt=" + opt.value + "&qty=" + qty();
+          toast("총 " + totalEl.textContent + "원 · 결제 페이지로 이동합니다.");
+        }
+      });
+    });
+
+    // 상세 안의 옵션 카드를 누르면 주문창에서 해당 옵션이 선택돼요
+    Array.prototype.forEach.call(document.querySelectorAll(".option[data-option]"), function (card) {
+      card.style.cursor = "pointer";
+      card.setAttribute("tabindex", "0");
+      card.setAttribute("role", "button");
+      var pick = function () {
+        select.value = card.getAttribute("data-option");
+        select.dispatchEvent(new Event("change"));
+        document.getElementById("product").scrollIntoView({ behavior: "smooth" });
+      };
+      card.addEventListener("click", pick);
+      card.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); }
+      });
+    });
+
+    render();
+    renderCart();
+  }
+
+  /* ---------- 7. 탑 버튼 ---------- */
+  function initTopButton() {
+    var btn = document.querySelector(".top-btn");
+    if (!btn) return;
+    var onScroll = function () { btn.classList.toggle("is-show", window.scrollY > 600); };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+    btn.addEventListener("click", function (e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     initImageFallback();
+    initGallery();
+    initOrder();
+    initTopButton();
     initCountdown();
     initCoupons();
     initFaq();

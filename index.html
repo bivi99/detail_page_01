@@ -11,6 +11,93 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <!-- 헤더 -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="#" class="site-logo">해남청년농부</a>
+      <a href="#product" class="site-cart" aria-label="장바구니">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11h11.2L21 7H6.2"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></svg>
+        <span class="site-cart__count" hidden>0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- 상품 주문창 -->
+  <section id="product" class="product" aria-label="상품 주문">
+    <div class="product__gallery">
+      <figure class="ph product__main" data-label="상품 대표 사진">
+        <img src="images/product-5kg.jpg" alt="해남청년농부 해남 꿀 고구마 박스" id="productMainImg">
+      </figure>
+      <ul class="product__thumbs">
+        <li><button type="button" class="product__thumb is-active" data-src="images/product-5kg.jpg" aria-label="5kg 박스 사진 보기"><img src="images/product-5kg.jpg" alt=""></button></li>
+        <li><button type="button" class="product__thumb" data-src="images/hero.png" aria-label="화로 구이 사진 보기"><img src="images/hero.png" alt=""></button></li>
+        <li><button type="button" class="product__thumb" data-src="images/compare-fresh.png" aria-label="군고구마 단면 사진 보기"><img src="images/compare-fresh.png" alt=""></button></li>
+        <li><button type="button" class="product__thumb" data-src="images/point1-farm.png" aria-label="해남 농장 사진 보기"><img src="images/point1-farm.png" alt=""></button></li>
+      </ul>
+    </div>
+
+    <div class="product__info">
+      <div class="product__head">
+        <div class="chips chips--left">
+          <span class="pill pill--yellow">26년 햇고구마</span>
+          <span class="pill pill--pink">해남 산지직송</span>
+        </div>
+        <h1 class="product__name">해남청년농부 꿀 군고구마 (냉동)</h1>
+        <p class="product__price">
+          <span class="product__rate" data-rate>19%</span>
+          <strong data-price>56,900원</strong>
+          <s data-origin>69,900원</s>
+        </p>
+
+        <dl class="product__spec">
+          <div><dt>원산지</dt><dd>국내산 (전남 해남) · 베니하루카</dd></div>
+          <div><dt>배송</dt><dd>아이스박스 냉동배송 · 주문 후 익일 출고<br><small>5만원 이상 무료배송</small></dd></div>
+          <div><dt>조리</dt><dd>전자레인지 3분 · 후라이팬 5분</dd></div>
+        </dl>
+
+        <p class="product__desc">해남 황토밭에서 키운 꿀고구마를 화로에 구워 바로 얼렸습니다.<br>
+          데우기만 하면 갓 구운 맛 그대로, 껍질 사이로 꿀이 줄줄 흘러요.</p>
+      </div>
+
+      <table class="selectbox">
+        <tbody>
+          <tr>
+            <th scope="row"><label for="optSelect">옵션 선택</label></th>
+            <td>
+              <select id="optSelect" name="option">
+                <option value="">옵션을 선택해 주세요.</option>
+                <option value="2kg" data-price="25900" data-origin="29900" data-img="images/product-2kg.jpg">맛보기 2kg (약 10개입) - 25,900원</option>
+                <option value="5kg" data-price="56900" data-origin="69900" data-img="images/product-5kg.jpg">[BEST] 실속 5kg (약 25개입) - 56,900원</option>
+                <option value="7kg" data-price="74900" data-origin="94900" data-img="images/product-7kg.jpg">넉넉 7kg (약 35개입) - 74,900원</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">수량</th>
+            <td>
+              <div class="qty">
+                <button type="button" class="qty__btn" data-qty="-1" aria-label="수량 빼기">−</button>
+                <input type="number" id="qtyInput" class="qty__input" value="1" min="1" max="20" aria-label="수량">
+                <button type="button" class="qty__btn" data-qty="1" aria-label="수량 더하기">+</button>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="total">
+        <span>총 상품금액</span>
+        <strong><span data-total>0</span>원</strong>
+      </div>
+
+      <ul class="order">
+        <li><button type="button" class="order__btn" data-action="cart">장바구니</button></li>
+        <li><button type="button" class="order__btn order__btn--buy" data-action="buy">구매하기</button></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 상세페이지 -->
   <main class="page">
 
     <!-- 01 이벤트 띠배너 -->
@@ -314,29 +401,65 @@
           </div>
         </div>
       </div>
-
-      <div class="notice">
-        <h3 class="notice__title">상품정보제공고시</h3>
-        <table class="notice__table">
-          <tbody>
-            <tr><th scope="row">품목</th><td>냉동 군고구마</td></tr>
-            <tr><th scope="row">원산지</th><td>국내산 (전남 해남)</td></tr>
-            <tr><th scope="row">중량 · 수량</th><td>2kg(약 10개) / 5kg(약 25개) / 7kg(약 35개) · 개당 약 200g</td></tr>
-            <tr><th scope="row">보관 방법</th><td>-18℃ 이하 냉동 보관</td></tr>
-            <tr><th scope="row">소비기한</th><td>제조일로부터 3개월 (해동 시 최대한 빠른 시일 내에 섭취해주세요.)</td></tr>
-          </tbody>
-        </table>
-      </div>
     </section>
 
     <!-- 12 하단 CTA -->
     <section class="cta">
       <h2 class="title">올겨울 간식은<br>해남청년농부 군고구마로!</h2>
       <p class="cta__sub">5만원 이상 무료배송 · 아이스박스에 담아 보내드려요</p>
-      <a class="btn btn--cta" href="#options">지금 구매하기</a>
+      <a class="btn btn--cta" href="#product">지금 구매하기</a>
     </section>
 
   </main>
+
+  <!-- 제품 세부 정보 -->
+  <section class="info" aria-labelledby="infoTitle">
+    <h2 id="infoTitle" class="info__title">제품 세부 정보</h2>
+
+    <h3>상품정보제공고시</h3>
+    <table class="info__table">
+      <tbody>
+        <tr><th scope="row">품목</th><td>냉동 군고구마</td></tr>
+        <tr><th scope="row">원산지</th><td>국내산 (전남 해남)</td></tr>
+        <tr><th scope="row">중량 · 수량</th><td>2kg(약 10개) / 5kg(약 25개) / 7kg(약 35개) · 개당 약 200g</td></tr>
+        <tr><th scope="row">보관 방법</th><td>-18℃ 이하 냉동 보관</td></tr>
+        <tr><th scope="row">소비기한</th><td>제조일로부터 3개월 (해동 시 최대한 빠른 시일 내에 섭취해주세요.)</td></tr>
+      </tbody>
+    </table>
+
+    <h3>조리 방법</h3>
+    <p>전자레인지 : 냉동 상태 그대로 접시에 올려 3분 (700W 기준)</p>
+    <p>후라이팬 : 기름 없이 약불에서 굴려 가며 5분</p>
+    <p>에어프라이어 : 5분, 중간에 한 번 뒤집기</p>
+    <p class="info__note">* 고구마 크기와 기기 사양에 따라 시간을 조절해 주세요.</p>
+
+    <h3>배송 안내</h3>
+    <p>주문 후 익일 출고되며, 아이스박스에 담아 냉동 상태로 보내드려요.</p>
+    <p>5만원 이상 구매 시 무료배송입니다.</p>
+
+    <h3>보관 및 섭취 시 주의사항</h3>
+    <ol>
+      <li>받으시면 바로 냉동실(-18℃ 이하)에 보관해 주세요.</li>
+      <li>해동한 고구마는 다시 얼리지 말아 주세요.</li>
+      <li>조리 직후에는 속이 매우 뜨거우니 주의해 주세요.
+        <ol class="ol_in">
+          <li>어린이가 드실 때는 한 김 식혀 주세요.</li>
+          <li>전자레인지에는 전용 용기를 사용해 주세요.</li>
+        </ol>
+      </li>
+    </ol>
+  </section>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <span class="site-logo site-logo--white">해남청년농부</span>
+    <p>땅끝 해남 황토밭에서 키운 꿀고구마</p>
+  </footer>
+
+  <!-- 탑 버튼 -->
+  <a href="#" class="top-btn" aria-label="맨 위로">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14l6-6 6 6"/></svg>
+  </a>
 
   <div class="toast" role="status" aria-live="polite"></div>
 
