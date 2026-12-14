@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,13 +11,18 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
   <!-- 헤더 -->
   <header class="site-header">
     <div class="site-header__inner">
       <a href="#" class="site-logo">해남청년농부</a>
       <a href="#product" class="site-cart" aria-label="장바구니">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11h11.2L21 7H6.2"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 4h2l2.4 11h11.2L21 7H6.2" />
+          <circle cx="9" cy="19.5" r="1.5" />
+          <circle cx="17" cy="19.5" r="1.5" />
+        </svg>
         <span class="site-cart__count" hidden>0</span>
       </a>
     </div>
@@ -29,10 +35,14 @@
         <img src="images/product-5kg.jpg" alt="해남청년농부 해남 꿀 고구마 박스" id="productMainImg">
       </figure>
       <ul class="product__thumbs">
-        <li><button type="button" class="product__thumb is-active" data-src="images/product-5kg.jpg" aria-label="5kg 박스 사진 보기"><img src="images/product-5kg.jpg" alt=""></button></li>
-        <li><button type="button" class="product__thumb" data-src="images/hero.png" aria-label="화로 구이 사진 보기"><img src="images/hero.png" alt=""></button></li>
-        <li><button type="button" class="product__thumb" data-src="images/compare-fresh.png" aria-label="군고구마 단면 사진 보기"><img src="images/compare-fresh.png" alt=""></button></li>
-        <li><button type="button" class="product__thumb" data-src="images/point1-farm.png" aria-label="해남 농장 사진 보기"><img src="images/point1-farm.png" alt=""></button></li>
+        <li><button type="button" class="product__thumb is-active" data-src="images/product-5kg.jpg"
+            aria-label="5kg 박스 사진 보기"><img src="images/product-5kg.jpg" alt=""></button></li>
+        <li><button type="button" class="product__thumb" data-src="images/hero.png" aria-label="화로 구이 사진 보기"><img
+              src="images/hero.png" alt=""></button></li>
+        <li><button type="button" class="product__thumb" data-src="images/compare-fresh.png"
+            aria-label="군고구마 단면 사진 보기"><img src="images/compare-fresh.png" alt=""></button></li>
+        <li><button type="button" class="product__thumb" data-src="images/point1-farm.png" aria-label="해남 농장 사진 보기"><img
+              src="images/point1-farm.png" alt=""></button></li>
       </ul>
     </div>
 
@@ -50,9 +60,18 @@
         </p>
 
         <dl class="product__spec">
-          <div><dt>원산지</dt><dd>국내산 (전남 해남) · 베니하루카</dd></div>
-          <div><dt>배송</dt><dd>아이스박스 냉동배송 · 주문 후 익일 출고<br><small>5만원 이상 무료배송</small></dd></div>
-          <div><dt>조리</dt><dd>전자레인지 3분 · 후라이팬 5분</dd></div>
+          <div>
+            <dt>원산지</dt>
+            <dd>국내산 (전남 해남) · 베니하루카</dd>
+          </div>
+          <div>
+            <dt>배송</dt>
+            <dd>아이스박스 냉동배송 · 주문 후 익일 출고<br><small>5만원 이상 무료배송</small></dd>
+          </div>
+          <div>
+            <dt>조리</dt>
+            <dd>전자레인지 3분 · 후라이팬 5분</dd>
+          </div>
         </dl>
 
         <p class="product__desc">해남 황토밭에서 키운 꿀고구마를 화로에 구워 바로 얼렸습니다.<br>
@@ -66,9 +85,12 @@
             <td>
               <select id="optSelect" name="option">
                 <option value="">옵션을 선택해 주세요.</option>
-                <option value="2kg" data-price="25900" data-origin="29900" data-img="images/product-2kg.jpg">맛보기 2kg (약 10개입) - 25,900원</option>
-                <option value="5kg" data-price="56900" data-origin="69900" data-img="images/product-5kg.jpg">[BEST] 실속 5kg (약 25개입) - 56,900원</option>
-                <option value="7kg" data-price="74900" data-origin="94900" data-img="images/product-7kg.jpg">넉넉 7kg (약 35개입) - 74,900원</option>
+                <option value="2kg" data-price="25900" data-origin="29900" data-img="images/product-2kg.jpg">맛보기 2kg (약
+                  10개입) - 25,900원</option>
+                <option value="5kg" data-price="56900" data-origin="69900" data-img="images/product-5kg.jpg">[BEST] 실속
+                  5kg (약 25개입) - 56,900원</option>
+                <option value="7kg" data-price="74900" data-origin="94900" data-img="images/product-7kg.jpg">넉넉 7kg (약
+                  35개입) - 74,900원</option>
               </select>
             </td>
           </tr>
@@ -175,7 +197,8 @@
           <p class="step__desc">꿀이 배어 나올<br>때까지 구워요</p>
         </li>
         <li class="step">
-          <figure class="ph ph--circle" data-label="급속 냉동"><img src="images/step3-freeze.png" alt="구운 고구마 급속 냉동"></figure>
+          <figure class="ph ph--circle" data-label="급속 냉동"><img src="images/step3-freeze.png" alt="구운 고구마 급속 냉동">
+          </figure>
           <span class="pill pill--yellow pill--sm">STEP 3</span>
           <strong class="step__title">급속 냉동</strong>
           <p class="step__desc">구운 맛 그대로<br>바로 얼려요</p>
@@ -203,7 +226,9 @@
               <span class="coupon__desc">첫 구매 고객 전용</span>
             </span>
             <span class="coupon__get">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 4v12M6 11l6 6 6-6M5 20h14" />
+              </svg>
               <span class="coupon__state">받기</span>
             </span>
           </button>
@@ -215,7 +240,9 @@
               <span class="coupon__desc">5만원 이상 구매 시</span>
             </span>
             <span class="coupon__get">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 4v12M6 11l6 6 6-6M5 20h14" />
+              </svg>
               <span class="coupon__state">받기</span>
             </span>
           </button>
@@ -227,7 +254,9 @@
               <span class="coupon__desc">5만원 이상 구매 시</span>
             </span>
             <span class="coupon__get">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 4v12M6 11l6 6 6-6M5 20h14" />
+              </svg>
               <span class="coupon__state">받기</span>
             </span>
           </button>
@@ -236,7 +265,10 @@
 
       <div class="timesale" data-deadline="2026-12-21T00:00:00+09:00">
         <div class="timesale__label">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 7v5l3 2" />
+          </svg>
           <div>
             <strong>타임세일 마감까지</strong>
             <span>12월 20일(일) 자정까지</span>
@@ -259,7 +291,8 @@
       <div class="point1__copy">
         <span class="eyebrow">POINT 01</span>
         <h2 class="title title--left">땅끝 해남 황토밭에서<br>키운 꿀고구마</h2>
-        <p class="body">해남은 황토와 바닷바람, 넉넉한 햇볕 덕분에 고구마 맛있기로 유명한 곳입니다.<br class="br-pc"> 해남 청년농부가 직접 키운 베니하루카 품종만 골라 구웠습니다.</p>
+        <p class="body">해남은 황토와 바닷바람, 넉넉한 햇볕 덕분에 고구마 맛있기로 유명한 곳입니다.<br class="br-pc"> 해남 청년농부가 직접 키운 베니하루카 품종만 골라 구웠습니다.
+        </p>
       </div>
     </section>
 
@@ -283,14 +316,16 @@
       </header>
       <div class="methods">
         <article class="method">
-          <figure class="ph ph--method" data-label="전자레인지 조리컷"><img src="images/howto-microwave.png" alt="전자레인지로 군고구마를 데우는 모습"></figure>
+          <figure class="ph ph--method" data-label="전자레인지 조리컷"><img src="images/howto-microwave.png"
+              alt="전자레인지로 군고구마를 데우는 모습"></figure>
           <span class="pill pill--yellow">간편하게</span>
           <h3 class="method__title">전자레인지 3분</h3>
           <p class="method__body">냉동 상태 그대로 접시에 올려<br>3분 데워 주세요.</p>
           <p class="method__note">가정용 700W 기준이에요. 크기에 따라 시간을 조절해 주세요.</p>
         </article>
         <article class="method">
-          <figure class="ph ph--method" data-label="후라이팬 조리컷"><img src="images/howto-pan.png" alt="후라이팬에 군고구마를 굴려 굽는 모습"></figure>
+          <figure class="ph ph--method" data-label="후라이팬 조리컷"><img src="images/howto-pan.png"
+              alt="후라이팬에 군고구마를 굴려 굽는 모습"></figure>
           <span class="pill pill--plum">더 맛있게</span>
           <h3 class="method__title">후라이팬 5분</h3>
           <p class="method__body">기름 없이 약불에 올려<br>굴려 가며 5분 구워 주세요.</p>
@@ -298,9 +333,18 @@
         </article>
       </div>
       <ul class="time-chips">
-        <li class="time-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>전자레인지 3분<small>700W 기준</small></span></li>
-        <li class="time-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>후라이팬 5분<small>약불에서</small></span></li>
-        <li class="time-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>에어프라이어 5분<small>중간에 한 번 뒤집기</small></span></li>
+        <li class="time-chip"><svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 7v5l3 2" />
+          </svg><span>전자레인지 3분<small>700W 기준</small></span></li>
+        <li class="time-chip"><svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 7v5l3 2" />
+          </svg><span>후라이팬 5분<small>약불에서</small></span></li>
+        <li class="time-chip"><svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 7v5l3 2" />
+          </svg><span>에어프라이어 5분<small>중간에 한 번 뒤집기</small></span></li>
       </ul>
     </section>
 
@@ -313,13 +357,33 @@
       <div class="table-wrap">
         <table class="vs">
           <thead>
-            <tr><th scope="col">구분</th><th scope="col">일반 냉동 고구마</th><th scope="col" class="is-ours">해남청년농부</th></tr>
+            <tr>
+              <th scope="col">구분</th>
+              <th scope="col">일반 냉동 고구마</th>
+              <th scope="col" class="is-ours">해남청년농부</th>
+            </tr>
           </thead>
           <tbody>
-            <tr><th scope="row">원산지</th><td>제품별 상이</td><td class="is-ours">전남 해남 (직접 재배)</td></tr>
-            <tr><th scope="row">굽는 방식</th><td>제품별 상이</td><td class="is-ours">화로 구이</td></tr>
-            <tr><th scope="row">냉동 시점</th><td>제품별 상이</td><td class="is-ours">구운 직후 급속 냉동</td></tr>
-            <tr><th scope="row">조리 방법</th><td>제품별 상이</td><td class="is-ours">전자레인지 3분<br>후라이팬 5분</td></tr>
+            <tr>
+              <th scope="row">원산지</th>
+              <td>제품별 상이</td>
+              <td class="is-ours">전남 해남 (직접 재배)</td>
+            </tr>
+            <tr>
+              <th scope="row">굽는 방식</th>
+              <td>제품별 상이</td>
+              <td class="is-ours">화로 구이</td>
+            </tr>
+            <tr>
+              <th scope="row">냉동 시점</th>
+              <td>제품별 상이</td>
+              <td class="is-ours">구운 직후 급속 냉동</td>
+            </tr>
+            <tr>
+              <th scope="row">조리 방법</th>
+              <td>제품별 상이</td>
+              <td class="is-ours">전자레인지 3분<br>후라이팬 5분</td>
+            </tr>
           </tbody>
         </table>
       </div>
@@ -333,7 +397,8 @@
       </header>
       <ul class="option-list">
         <li class="option" data-option="2kg">
-          <figure class="ph ph--thumb" data-label="2kg"><img src="images/option-2kg.jpg" alt="해남청년농부 해남 꿀 고구마 2kg 박스"></figure>
+          <figure class="ph ph--thumb" data-label="2kg"><img src="images/option-2kg.jpg" alt="해남청년농부 해남 꿀 고구마 2kg 박스">
+          </figure>
           <div class="option__info">
             <strong class="option__name">맛보기 2kg</strong>
             <span class="option__desc">약 10개입<br>혼자, 둘이 먹기 딱</span>
@@ -345,7 +410,8 @@
         </li>
         <li class="option option--best" data-option="5kg">
           <span class="best">BEST</span>
-          <figure class="ph ph--thumb" data-label="5kg"><img src="images/option-5kg.jpg" alt="해남청년농부 해남 꿀 고구마 5kg 박스"></figure>
+          <figure class="ph ph--thumb" data-label="5kg"><img src="images/option-5kg.jpg" alt="해남청년농부 해남 꿀 고구마 5kg 박스">
+          </figure>
           <div class="option__info">
             <strong class="option__name">실속 5kg</strong>
             <span class="option__desc">약 25개입<br>가족 간식용 인기 구성</span>
@@ -356,7 +422,8 @@
           </div>
         </li>
         <li class="option" data-option="7kg">
-          <figure class="ph ph--thumb" data-label="7kg"><img src="images/option-7kg.jpg" alt="해남청년농부 해남 꿀 고구마 7kg 박스"></figure>
+          <figure class="ph ph--thumb" data-label="7kg"><img src="images/option-7kg.jpg" alt="해남청년농부 해남 꿀 고구마 7kg 박스">
+          </figure>
           <div class="option__info">
             <strong class="option__name">넉넉 7kg</strong>
             <span class="option__desc">약 35개입<br>넉넉하게 쟁여두기</span>
@@ -368,10 +435,22 @@
         </li>
       </ul>
       <ul class="trust">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>주문 후 익일 출고</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M4.9 7l14.2 10M4.9 17L19.1 7"/></svg>아이스박스 냉동배송</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg>안전 포장</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>교환 · 환불 안내</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 6h11v10H3zM14 10h4l3 3v3h-7" />
+            <circle cx="7" cy="18" r="2" />
+            <circle cx="17" cy="18" r="2" />
+          </svg>주문 후 익일 출고</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2v20M4.9 7l14.2 10M4.9 17L19.1 7" />
+          </svg>아이스박스 냉동배송</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 7l9-4 9 4v10l-9 4-9-4z" />
+            <path d="M3 7l9 4 9-4M12 11v10" />
+          </svg>안전 포장</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 11a8 8 0 1 0-2.3 5.7" />
+            <path d="M20 4v7h-7" />
+          </svg>교환 · 환불 안내</li>
       </ul>
     </section>
 
@@ -383,19 +462,25 @@
       </header>
       <div class="faq-list">
         <div class="faq-item">
-          <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a1" id="faq-q1"><span class="faq-q__mark">Q</span><span class="faq-q__text">배송 중에 녹지는 않나요?</span><span class="faq-q__icon" aria-hidden="true"></span></button></h3>
+          <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a1" id="faq-q1"><span
+                class="faq-q__mark">Q</span><span class="faq-q__text">배송 중에 녹지는 않나요?</span><span class="faq-q__icon"
+                aria-hidden="true"></span></button></h3>
           <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1" hidden>
             <p>아이스박스에 담아 냉동 상태로 보내드려요. 받으시면 바로 냉동실(-18℃ 이하)에 넣어 주세요.</p>
           </div>
         </div>
         <div class="faq-item">
-          <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a2" id="faq-q2"><span class="faq-q__mark">Q</span><span class="faq-q__text">냉동실에서 얼마나 보관할 수 있나요?</span><span class="faq-q__icon" aria-hidden="true"></span></button></h3>
+          <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a2" id="faq-q2"><span
+                class="faq-q__mark">Q</span><span class="faq-q__text">냉동실에서 얼마나 보관할 수 있나요?</span><span
+                class="faq-q__icon" aria-hidden="true"></span></button></h3>
           <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2" hidden>
             <p>제조일로부터 3개월이에요. 해동한 고구마는 최대한 빨리 드시고, 다시 얼리지 말아 주세요.</p>
           </div>
         </div>
         <div class="faq-item">
-          <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a3" id="faq-q3"><span class="faq-q__mark">Q</span><span class="faq-q__text">해동해서 차갑게 먹어도 되나요?</span><span class="faq-q__icon" aria-hidden="true"></span></button></h3>
+          <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a3" id="faq-q3"><span
+                class="faq-q__mark">Q</span><span class="faq-q__text">해동해서 차갑게 먹어도 되나요?</span><span class="faq-q__icon"
+                aria-hidden="true"></span></button></h3>
           <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3" hidden>
             <p>네, 냉장실이나 실온에서 살짝 녹여 시원하게 드셔도 맛있어요. 녹인 뒤에는 바로 드세요.</p>
           </div>
@@ -419,11 +504,26 @@
     <h3>상품정보제공고시</h3>
     <table class="info__table">
       <tbody>
-        <tr><th scope="row">품목</th><td>냉동 군고구마</td></tr>
-        <tr><th scope="row">원산지</th><td>국내산 (전남 해남)</td></tr>
-        <tr><th scope="row">중량 · 수량</th><td>2kg(약 10개) / 5kg(약 25개) / 7kg(약 35개) · 개당 약 200g</td></tr>
-        <tr><th scope="row">보관 방법</th><td>-18℃ 이하 냉동 보관</td></tr>
-        <tr><th scope="row">소비기한</th><td>제조일로부터 3개월 (해동 시 최대한 빠른 시일 내에 섭취해주세요.)</td></tr>
+        <tr>
+          <th scope="row">품목</th>
+          <td>냉동 군고구마</td>
+        </tr>
+        <tr>
+          <th scope="row">원산지</th>
+          <td>국내산 (전남 해남)</td>
+        </tr>
+        <tr>
+          <th scope="row">중량 · 수량</th>
+          <td>2kg(약 10개) / 5kg(약 25개) / 7kg(약 35개) · 개당 약 200g</td>
+        </tr>
+        <tr>
+          <th scope="row">보관 방법</th>
+          <td>-18℃ 이하 냉동 보관</td>
+        </tr>
+        <tr>
+          <th scope="row">소비기한</th>
+          <td>제조일로부터 3개월 (해동 시 최대한 빠른 시일 내에 섭취해주세요.)</td>
+        </tr>
       </tbody>
     </table>
 
@@ -458,11 +558,14 @@
 
   <!-- 탑 버튼 -->
   <a href="#" class="top-btn" aria-label="맨 위로">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14l6-6 6 6"/></svg>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M6 14l6-6 6 6" />
+    </svg>
   </a>
 
   <div class="toast" role="status" aria-live="polite"></div>
 
   <script src="js/main.js"></script>
 </body>
+
 </html>
